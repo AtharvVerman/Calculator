@@ -3,41 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calculator</title>
+    <title>Calculator4</title>
     <link rel="stylesheet" href="cal.css">
 </head>
 <body>
     <div id="cal">
         <h3>Calculator</h3>
-        <div id="display"></div>
+        <input type="text" id="display" disabled>
         <div id="row1" class="row">
-            <input type="button" value="X" id="x" onclick="input()">
-            <input type="button" value="AC" id="x" onclick="input()">
-            <input type="button" value="%" id="%" onclick="input()">
-            <input type="button" value="/" id="/" onclick="input()">
+            <input type="button" value="del" id="del" onclick="input(this)" class="button">
+            <input type="button" value="AC" id="AC" onclick="input(this)" class="button">
+            <input type="button" value="%" id="%" onclick="input(this)" class="button">
+            <input type="button" value="/" id="/" onclick="input(this)" class="button">
         </div>    
         <div id="row2" class="row">
-            <input type="button" value="7" id="7" onclick="input()">
-            <input type="button" value="8" id="8" onclick="input()">
-            <input type="button" value="9" id="9" onclick="input()">
-            <input type="button" value="*" id="*" onclick="input()">
+            <input type="button" value="7" id="7" onclick="input(this)" class="button">
+            <input type="button" value="8" id="8" onclick="input(this)" class="button">
+            <input type="button" value="9" id="9" onclick="input(this)" class="button">
+            <input type="button" value="*" id="*" onclick="input(this)" class="button">
         </div>    
         <div id="row3" class="row">
-            <input type="button" value="4" id="4" onclick="input()">
-            <input type="button" value="5" id="5" onclick="input()">
-            <input type="button" value="6" id="6" onclick="input()">
-            <input type="button" value="-" id="-" onclick="input()">
+            <input type="button" value="4" id="4" onclick="input(this)" class="button">
+            <input type="button" value="5" id="5" onclick="input(this)" class="button">
+            <input type="button" value="6" id="6" onclick="input(this)" class="button">
+            <input type="button" value="-" id="-" onclick="input(this)" class="button">
         </div>    
         <div id="row4" class="row">
-            <input type="button" value="1" id="1" onclick="input()">
-            <input type="button" value="2" id="2" onclick="input()">
-            <input type="button" value="3" id="3" onclick="input()">
-            <input type="button" value="+" id="+" onclick="input()">
+            <input type="button" value="1" id="1" onclick="input(this)" class="button">
+            <input type="button" value="2" id="2" onclick="input(this)" class="button">
+            <input type="button" value="3" id="3" onclick="input(this)" class="button">
+            <input type="button" value="+" id="+" onclick="input(this)" class="button">
         </div>    
         <div id="row5" class="row">
-            <input type="button" value="." id="." onclick="input()">
-            <input type="button" value="0" id="0" onclick="input()">
-            <input type="button" value="=" id="=" onclick="input()">
+            <input type="button" value="." id="." onclick="input(this)" class="button">
+            <input type="button" value="0" id="0" onclick="input(this)" class="button">
+            <input type="button" value="=" id="=" onclick="input(this)" class="Button">
         </div>    
     </div>
     
